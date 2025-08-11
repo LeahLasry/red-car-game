@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="./sign-up, log-in.css">
+</head>
+<body>
+    <div class="privates">
+        <form id="myForm" class="myForm" action="./game.html">
+            <h2>Sign-up</h2>
+            <div>
+                <input type="text" name="name" id="name" placeholder="Name" required>
+                <div class="red-error" id="nameError"></div>
+            </div>
+            <div>             
+                <input type="text" name="email" id="email" placeholder="Email" required>
+                <div class="red-error" id="emailError"></div>
+            </div>
+            <div>             
+                <input type="text" name="phonenumber" id="phonenumber" placeholder="Phone" required>
+                <div class="red-error" id="phoneError"></div>
+            </div>
+            <div>              
+                <input type="password" name="password" id="password" placeholder="Password" required>
+                <div class="red-error" id="passwordError"></div>
+            </div>
+            <div>       
+                <input type="password" name="submitPassword" id="retypepassword" placeholder="Verify Password" required>
+                <div class="red-error" id="retypepasswordError"></div>
+            </div>           
+            <input type="submit" value="Next">
+            <div>
+                <p>Have an acount?<a class="click_here" href="./log-in.html">Log-in</a></p>     
+            </div>
+        </form>
+    </div>
+    <script src="./sign-up.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* body{
+    background-image: url(./images/תמונה\ של\ קיר.jpg);
+    background-size: cover;
+    width: 90%;
+    height: 71vh;
+} */
+.car{
+    position: absolute;
+}
+.board{
+    position: relative;
+    margin-left: 60vh;
+}
+.gamePage{
+    background-color: white;
+}
+.square{
+    position: absolute;
+    width: 62px;
+    height: 62px;
+}
+.timer{
+    width: 130px;
+    height: 60px;
+    background-color: red;
+    color: black;
+    text-align: center;
+    font-size: 50px;
+}

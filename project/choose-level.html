@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./choose-level.css">
+</head>
+<body dir="ltr">
+    <h1>Wellcome to the Rush Hour</h1>
+    <h2>Choose a Level</h2>
+    <div class="img">
+        <img src="./images/חץ אדום.webp" alt="">
+    </div>
+    <div class="images">
+        <nav>
+            <div class="nav" data-level = "1">
+                <div class="level" id="start">
+                    <p>LEVEL 1</p>
+                    <img src="./images/רמה.jpg" alt="">
+                </div>
+            </div>
+            <div class="nav" data-level = "2">
+                <div class="level" id="start">
+                    <p>LEVEL 2</p>
+                    <img src="./images/רמה.jpg" alt="">
+                </div>
+            </div>
+            <div class="nav" data-level = "3">
+                <div class="level" id="start">
+                    <p>LEVEL 3</p>
+                    <img src="./images/רמה.jpg" alt="">
+                </div>
+            </div>
+        </nav>   
+    </div>
+    <div class="rulls">
+        <a href="./rulls.html">מדריך לשחקן</a>
+    </div> 
+    <script>
+        document.querySelectorAll('.nav').forEach(card => {
+            card.addEventListener('click', function() {
+            const level = this.getAttribute('data-level');
+            window.location.href = `game.html?level=${level}`;
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+img{
+    margin-left: 70vh;
+    height: 90vh;
+    width: 70vh;
+}
+body{
+    background-color: black;
+}
+a{
+    color: red;
+    margin-left: 100vh;
+    font-size: 35px;
+}
+a:hover{
+    color: white;
+}

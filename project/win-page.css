@@ -1,0 +1,14 @@
+body{
+    background-color: black;
+}
+p{
+    color: red;
+    text-align: center;
+    font-size: 100px;
+    margin-top: 10px;
+}  
+div{
+    color: red;
+    font-size: 30px;
+    margin-right: 30px;
+}
